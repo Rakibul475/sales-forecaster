@@ -1,0 +1,4 @@
+,MAE,RMSE,MAPE %
+Seasonal naive (last week),40.17,49.65,12.91
+Same day last year,44.17,58.94,13.52
+Gradient boosting,34.68,45.29,11.44
