@@ -24,7 +24,7 @@ Gradient boosting cuts error by about 14% versus the best baseline. Most of the 
 ## Run it
 
 ```bash
-pip install pandas numpy scikit-learn matplotlib
+pip install -r requirements.txt
 python forecast.py                       # synthetic data
 python forecast.py --csv my_sales.csv    # your data: columns date,sales and optional promo
 python forecast.py --horizon 30          # shorter holdout
