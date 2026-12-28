@@ -1,5 +1,7 @@
 # Sales forecaster
 
+[![Run](https://github.com/Rakibul475/sales-forecaster/actions/workflows/run.yml/badge.svg)](https://github.com/Rakibul475/sales-forecaster/actions/workflows/run.yml)
+
 Forecasts daily store sales 90 days ahead and checks whether a machine-learning model beats simple baselines on a held-out period.
 
 ## Results (last 90 days held out, synthetic data)
